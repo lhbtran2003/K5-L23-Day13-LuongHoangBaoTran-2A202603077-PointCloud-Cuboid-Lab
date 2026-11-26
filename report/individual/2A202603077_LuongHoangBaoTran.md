@@ -19,7 +19,7 @@ Hai frame đọc kỹ. Ảnh: `s01f24`, `s01f59` (ảnh nhìn từ trên xuống
 | `s01f24` | cạnh trên của ảnh nhìn từ trên xuống, x chỉ về cạnh trái, y chỉ về cạnh phải  | mặt đường phẳng, thấp hơn lidar tầm 2,35m đến 3,6m | 30 | bus | car | hai chiếc xe phía sau bus |
 | `s01f59` | cạnh trên của ảnh nhìn từ trên xuống, x chỉ về cạnh trái, y chỉ về cạnh phải  | mặt đường phẳng, thấp hơn lidar tầm 2,35m đến 3,6m | 40 | car | car | cụm phía trước vật xa nhất nhìn được |
 
-TODO(học viên): 3 điều **chỉ camera** cho biết và 3 điều **chỉ LiDAR** cho biết, lấy từ chính hai frame trên.
+Ba điều chỉ camera cho biết là: (1) màu sắc của vật thể, (2) texture và đặc điểm bề mặt, (3) các chi tiết hình ảnh như biển báo, đèn tín hiệu hoặc đặc điểm nhận dạng trực quan. Ba điều chỉ LiDAR cho biết là: (1) khoảng cách không gian chính xác đến vật thể, (2) kích thước 3D của vật thể theo mét, (3) độ cao và vị trí hình học của vật thể so với mặt đường.
 
 Tám frame lướt còn lại: `s02f38`, `s02f54`, `s03f25`, `s03f50`, `s04f14`, `s04f29`, `s05f15`, `s05f38`.
 
